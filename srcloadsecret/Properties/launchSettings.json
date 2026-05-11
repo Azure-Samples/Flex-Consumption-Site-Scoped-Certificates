@@ -1,9 +1,0 @@
-{
-  "profiles": {
-    "srcloadsecret": {
-      "commandName": "Project",
-      "commandLineArgs": "--port 7124",
-      "launchBrowser": false
-    }
-  }
-}
