@@ -9,9 +9,13 @@ languages:
 - bicep
 ---
 
-# Flex Consumption plan - Bicep sample with Azure Verified Modules | Azure Functions
+# Flex Consumption plan - Bicep infrastructure
 
-This bicep sample deploys a function app and other required resources in a Flex Consumption plan using **Azure Verified Modules (AVM)**. This updated template provides enhanced security, standardization, and maintainability compared to custom modules.
+This folder contains the Bicep templates that provision a Flex Consumption Azure Functions app with **site-scoped certificates enabled**. The templates use **Azure Verified Modules (AVM)** where possible for enhanced security, standardization, and maintainability.
+
+The Function App is created with `siteScopedCertificatesEnabled: true` so that you can add certificates that are scoped to the individual function app (rather than shared across a webspace) using the Azure Portal.
+
+These templates are consumed by the [Azure Developer CLI (`azd`)](https://learn.microsoft.com/azure/developer/azure-developer-cli/) using the [`azure.yaml`](../azure.yaml) and [`main.parameters.json`](./main.parameters.json) files at the root of the repo. They can also be deployed directly with the Azure CLI as shown below.
 
 ## Architecture Overview
 

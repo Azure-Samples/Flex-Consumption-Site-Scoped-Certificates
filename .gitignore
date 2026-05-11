@@ -1,6 +1,9 @@
 # Visual Studio Code
 .vscode/
 
+# Azure Developer CLI
+.azure/
+
 # Azure functions
 local.settings.json
 

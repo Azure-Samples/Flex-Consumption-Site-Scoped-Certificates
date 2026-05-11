@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": {
+      "value": "${AZURE_ENV_NAME}"
+    },
+    "location": {
+      "value": "${AZURE_LOCATION}"
+    },
+    "principalId": {
+      "value": "${AZURE_PRINCIPAL_ID}"
+    },
+    "functionAppRuntime": {
+      "value": "${FUNCTION_APP_RUNTIME=dotnet-isolated}"
+    },
+    "functionAppRuntimeVersion": {
+      "value": "${FUNCTION_APP_RUNTIME_VERSION=8.0}"
+    },
+    "maximumInstanceCount": {
+      "value": "${MAXIMUM_INSTANCE_COUNT=100}"
+    },
+    "instanceMemoryMB": {
+      "value": "${INSTANCE_MEMORY_MB=2048}"
+    },
+    "zoneRedundant": {
+      "value": "${ZONE_REDUNDANT=false}"
+    }
+  }
+}
