@@ -165,7 +165,6 @@ See [`infra/README.md`](./infra/README.md) for more options and validation/what-
 
 ## Resources
 
-- [Site-scoped certificates documentation (preview, draft PR)](https://github.com/MicrosoftDocs/azure-docs/pull/128469)
-- [Azure Functions Flex Consumption plan](https://learn.microsoft.com/azure/azure-functions/flex-consumption-plan)
-- [Use a TLS/SSL certificate in your code in Azure App Service](https://learn.microsoft.com/azure/app-service/configure-ssl-certificate-in-code)
-- [Azure Developer CLI](https://learn.microsoft.com/azure/developer/azure-developer-cli/)
+- [Azure Functions Flex Consumption considerations]([Considerations section for Flex Consumption has been updated](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan#considerations))
+- [configuring site scoped certificates and considerations](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-how-to#configure-site-scoped-certificates)
+- [Configuring site scoped certificates via infrastructure as code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-infrastructure-as-code#site-scoped-certificates)
