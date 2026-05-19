@@ -165,6 +165,6 @@ See [`infra/README.md`](./infra/README.md) for more options and validation/what-
 
 ## Resources
 
-- [Azure Functions Flex Consumption considerations]([Considerations section for Flex Consumption has been updated](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan#considerations))
+- [Azure Functions Flex Consumption considerations](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan#considerations)
 - [configuring site scoped certificates and considerations](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-how-to#configure-site-scoped-certificates)
 - [Configuring site scoped certificates via infrastructure as code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-infrastructure-as-code#site-scoped-certificates)
